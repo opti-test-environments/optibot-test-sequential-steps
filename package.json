@@ -1,0 +1,20 @@
+{
+  "name": "optibot-test-sequential-steps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "sleep 40 && eslint 'src/**/*.ts'",
+    "typecheck": "sleep 40 && tsc --noEmit",
+    "test": "node --import tsx/esm --test --test-timeout=120000 'src/**/*.test.ts'",
+    "build": "tsc --outDir dist"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/node": "^25.5.0",
+    "eslint": "^9.18.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.20.0"
+  }
+}
